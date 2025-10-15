@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Tanguero Artificial | El alma del tango nunca muere</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="circuit-overlay"></div>
+            <div class="neon-grid"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title neon-pulse">
+                <span class="typewriter">Un Tanguero Artificial</span>
+                <div class="subtitle-hero">El alma del tango nunca muere. Solo aprende nuevos acordes.</div>
+            </h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                El tango renace en código binario, sin perder ni un gramo de su alma.
+            </p>
+            <div class="cta-container" data-aos="fade-up" data-aos-delay="400">
+                <a href="#" class="cta-primary neon-button">
+                    Escuchá la Milonga Neural
+                    <span class="spotify-icon">♪</span>
+                </a>
+            </div>
+        </div>
+        <div class="tango-pulse"></div>
+    </section>
+
+    <!-- PDF Document Section -->
+    <section class="pdf-section" id="documento">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">El Documento: La Visión Completa</h2>
+                <div class="neon-line"></div>
+            </div>
+            
+            <div class="pdf-content">
+                <div class="pdf-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="pdf-icon">
+                        <div class="document-icon">📄</div>
+                        <div class="pdf-glow"></div>
+                    </div>
+                    <div class="pdf-info">
+                        <h3>Un Tanguero Artificial</h3>
+                        <p class="pdf-description">
+                            El documento completo del proyecto que explora la intersección entre tradición y tecnología, 
+                            donde el tango encuentra su futuro digital.
+                        </p>
+                        <div class="pdf-actions">
+                            <button class="pdf-view-btn neon-button" onclick="openPDFViewer()">
+                                Ver Documento
+                                <span class="view-icon">👁</span>
+                            </button>
+                            <a href="PDF/Un-Tanguero-Artificial 2.pdf" download class="pdf-download-btn neon-button">
+                                Descargar PDF
+                                <span class="download-icon">⬇</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- PDF Viewer Modal -->
+        <div id="pdfViewer" class="pdf-viewer-modal">
+            <div class="pdf-viewer-content">
+                <div class="pdf-viewer-header">
+                    <h3>Un Tanguero Artificial - Documento Completo</h3>
+                    <button class="close-viewer" onclick="closePDFViewer()">&times;</button>
+                </div>
+                <div class="pdf-viewer-body">
+                    <iframe id="pdfFrame" src="" frameborder="0"></iframe>
+                </div>
+                <div class="pdf-viewer-footer">
+                    <a href="PDF/Un-Tanguero-Artificial 2.pdf" download class="download-from-viewer neon-button">
+                        Descargar PDF
+                        <span class="download-icon">⬇</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dualidad Section -->
+    <section class="dualidad" id="dualidad">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">Dualidad: Entre el bandoneón y el algoritmo</h2>
+                <div class="neon-line"></div>
+            </div>
+            
+            <div class="dualidad-cards">
+                <div class="card tradition-card" data-aos="slide-right" data-aos-delay="200">
+                    <div class="card-image">
+                        <img src="./img/imagen8.png" alt="Tradición tanguera" class="sepia-filter">
+                        <div class="tradition-overlay">
+                            <div class="overlay-text">Tradición</div>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Origen</h3>
+                        <p>Su abuelo tocaba el bandoneón. Domingos en San Telmo, partituras amarillentas.</p>
+                    </div>
+                </div>
+                
+                <div class="card technology-card" data-aos="slide-left" data-aos-delay="400">
+                    <div class="card-content">
+                        <h3>Presente</h3>
+                        <p>Él programa emociones con algoritmos. Redes neuronales aprendiendo a sentir.</p>
+                    </div>
+                    <div class="card-image">
+                        <img src="img/imagen3.png" alt="Tecnología y algoritmos" class="tech-filter">
+                        <div class="code-overlay">
+                            <div class="code-lines">
+                                <span>function tangoBeat() {</span>
+                                <span>&nbsp;&nbsp;return emotion.compile();</span>
+                                <span>&nbsp;&nbsp;neural.learn(passion);</span>
+                                <span>}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    
+                    
+                </div>
+            </div>
+            
+            <div class="dualidad-conclusion" data-aos="fade-up" data-aos-delay="600">
+                <p class="conclusion-text neon-pulse">El tango no murió, solo se actualizó al 3.0.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MVP Section -->
+    <section class="mvp" id="mvp">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">El MVP: Un experimento que late</h2>
+            </div>
+            
+            <div class="mvp-content">
+                <div class="mvp-points">
+                    <div class="mvp-point" data-aos="fade-up" data-aos-delay="200">
+                        <div class="point-icon">♪</div>
+                        <div class="point-content">
+                            <h3>Single Original</h3>
+                            <p>"Milonga Neural" - El primer tango creado en colaboración con inteligencia artificial.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mvp-point" data-aos="fade-up" data-aos-delay="400">
+                        <div class="point-icon">▶</div>
+                        <div class="point-content">
+                            <h3>Mini Documental</h3>
+                            <p>6 minutos de pura emoción en YouTube.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mvp-point" data-aos="fade-up" data-aos-delay="600">
+                        <div class="point-icon">💬</div>
+                        <div class="point-content">
+                            <h3>Validación Cultural</h3>
+                            <p>Midiendo la recepción, es una conversación entre generaciones.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <blockquote class="mvp-quote" data-aos="fade-up" data-aos-delay="800">
+                    <p>"Este MVP no es solo un producto: es una conversación entre generaciones."</p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conocé a Agustín Section -->
+    <section class="agustin-section" id="agustin">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">Conocé a Agustín: El Alma Detrás del Algoritmo</h2>
+                <div class="neon-line"></div>
+            </div>
+            
+            <div class="agustin-content">
+                <div class="agustin-images" data-aos="slide-right" data-aos-delay="200">
+                    <div class="main-image">
+                        <img src="img/Agustin page.jpg" alt="Agustín - Un Tanguero Artificial" class="agustin-photo">
+                        <div class="image-overlay">
+                            <div class="overlay-text">El artista detrás de la revolución</div>
+                        </div>
+                    </div>
+                    <div class="secondary-image">
+                        <img src="img/Agustin page 2.jpg" alt="Agustín creando música" class="agustin-photo-2">
+                    </div>
+                </div>
+                
+                <div class="agustin-bio" data-aos="slide-left" data-aos-delay="400">
+                    <div class="bio-content">
+                        <h3 class="bio-title">Donde la tradición encuentra la innovación</h3>
+                        <p class="bio-text">
+                            Agustín no es solo un músico: es un puente entre mundos. Con un bandoneón en una mano y un código en la otra, 
+                            ha logrado lo imposible: que la inteligencia artificial aprenda a sentir el compás del 2x4.
+                        </p>
+                        <p class="bio-text">
+                            Su abuelo le enseñó los primeros acordes en las baldosas de San Telmo. Hoy, esas mismas melodías 
+                            resuenan en algoritmos que comprenden el alma del tango como nunca antes.
+                        </p>
+                        <blockquote class="artist-quote">
+                            "No estoy reemplazando al tango tradicional. Estoy ayudándolo a evolucionar, 
+                            como siempre lo hizo a través de las generaciones."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería Visual -->
+    <section class="visual-gallery" id="gallery">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">El Proceso Creativo: Frames de una Revolución</h2>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="img/imagen1.png" alt="Proceso creativo 1">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Los Primeros Acordes</h4>
+                            <p>Donde el código encuentra al compás</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/imagen2.png" alt="Proceso creativo 2">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>La Fusión</h4>
+                            <p>Tradición y tecnología en armonía</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="img/imagen3.png" alt="Proceso creativo 3">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>El Laboratorio</h4>
+                            <p>Donde nacen las milongas neurales</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="img/imagen4.png" alt="Proceso creativo 4">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>Los Datos Bailan</h4>
+                            <p>Visualización del tango artificial</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="img/imagen5.png" alt="Proceso creativo 5">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>La Composición</h4>
+                            <p>Algoritmos que sienten</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="img/imagen6.png" alt="Proceso creativo 6">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>El Ensayo</h4>
+                            <p>Perfeccionando la emoción digital</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="gallery-grid-extra">
+                <div class="gallery-item wide" data-aos="fade-up" data-aos-delay="700">
+                    <img src="img/imagen7.png" alt="Proceso creativo 7">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>La Gran Revelación</h4>
+                            <p>Cuando la máquina aprendió a sentir el tango</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="800">
+                    <img src="img/imagen8.png" alt="Proceso creativo 8">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>El Futuro</h4>
+                            <p>Donde el tango nunca muere</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item" data-aos="fade-up" data-aos-delay="900">
+                    <img src="img/imagen9.png" alt="Proceso creativo 9">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h4>La Eternidad</h4>
+                            <p>Un legado que trasciende generaciones</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Harágán Section -->
+    <section class="haragan-section" id="haragan">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">Conocé a Harágán: La Mascota del Futuro</h2>
+                <div class="neon-line"></div>
+            </div>
+            
+            <div class="haragan-content">
+                <div class="haragan-intro" data-aos="fade-up" data-aos-delay="200">
+                    <div class="haragan-avatar">
+                        <img src="img/Haragan mascota.png" alt="Harágán - Mascota de Un Tanguero Artificial" class="mascot-image">
+                        <div class="mascot-glow"></div>
+                    </div>
+                    <div class="haragan-description">
+                        <h3>El Algoritmo con Alma Porteña</h3>
+                        <p>
+                            Harágán no es solo una mascota: es la representación digital del espíritu tanguero que vive en cada línea de código. 
+                            Este personaje cyber-porteño guía a los usuarios a través de la experiencia musical, 
+                            mostrando cómo la tecnología puede tener corazón de barrio.
+                        </p>
+                        <p class="haragan-quote">
+                            "Soy el puente entre el conventillo y el servidor, entre el bandoneón y el byte."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="haragan-videos">
+                    <h4 class="videos-title" data-aos="fade-up" data-aos-delay="400">Harágán en Acción</h4>
+                    <div class="videos-grid">
+                        <div class="video-container" data-aos="slide-right" data-aos-delay="500">
+                            <video controls class="haragan-video">
+                                <source src="videos/Haragan 1.mp4" type="video/mp4">
+                                Tu navegador no soporta el elemento de video.
+                            </video>
+                            <div class="video-overlay">
+                                <h5>Harágán: El Despertar</h5>
+                                <p>La primera vez que cobró vida digital</p>
+                            </div>
+                        </div>
+                        
+                        <div class="video-container" data-aos="slide-left" data-aos-delay="600">
+                            <video controls class="haragan-video">
+                                <source src="videos/Haragan 2.mp4" type="video/mp4">
+                                Tu navegador no soporta el elemento de video.
+                            </video>
+                            <div class="video-overlay">
+                                <h5>Harágán: La Evolución</h5>
+                                <p>Cómo aprende a bailar el tango del futuro</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Música Section -->
+    <section class="music-section" id="musica">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">El Disco: Harágán</h2>
+                <div class="neon-line"></div>
+            </div>
+            
+            <div class="music-content">
+                <div class="album-cover" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="img/Portada haragan.jpeg" alt="Portada del disco Harágán" class="cover-image">
+                    <div class="vinyl-effect"></div>
+                    <div class="album-info">
+                        <h3>Harágán</h3>
+                        <p class="album-subtitle">El primer álbum de tango artificial</p>
+                    </div>
+                </div>
+                
+                <div class="music-player" data-aos="slide-left" data-aos-delay="400">
+                    <h4 class="player-title">Tracklist Neural</h4>
+                    <div class="track-list">
+                        <div class="track-item" data-track="1">
+                            <div class="track-info">
+                                <span class="track-number">01</span>
+                                <div class="track-details">
+                                    <h5>Tango 1</h5>
+                                    <p>La primera milonga que sintió el algoritmo</p>
+                                </div>
+                            </div>
+                            <button class="play-button" data-audio="musica/tango 1.mp4">
+                                <span class="play-icon">▶</span>
+                            </button>
+                        </div>
+                        
+                        <div class="track-item" data-track="2">
+                            <div class="track-info">
+                                <span class="track-number">02</span>
+                                <div class="track-details">
+                                    <h5>Tango 2</h5>
+                                    <p>Cuando la máquina aprendió a llorar</p>
+                                </div>
+                            </div>
+                            <button class="play-button" data-audio="musica/tango 2.mp4">
+                                <span class="play-icon">▶</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="audio-player">
+                        <audio id="audioPlayer" controls>
+                            <source src="" type="audio/mp4">
+                            Tu navegador no soporta el elemento de audio.
+                        </audio>
+                        <div class="now-playing">
+                            <span id="nowPlayingText">Seleccioná un track para escuchar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Podcast Section -->
+    <section class="podcast-section" id="podcast">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">El Podcast: Conversaciones desde el Futuro</h2>
+                <div class="neon-line"></div>
+            </div>
+            
+            <div class="podcast-content">
+                <div class="podcast-video" data-aos="slide-right" data-aos-delay="200">
+                    <div class="video-wrapper">
+                        <iframe 
+                            src="https://www.youtube.com/embed/_rNzFiMfiD0" 
+                            title="Un Tanguero Artificial - Podcast" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen
+                            class="podcast-iframe">
+                        </iframe>
+                        <div class="video-glow"></div>
+                    </div>
+                </div>
+                
+                <div class="podcast-info" data-aos="slide-left" data-aos-delay="400">
+                    <h3>Reflexiones sobre el Arte y la Tecnología</h3>
+                    <p class="podcast-description">
+                        En este podcast, Agustín comparte su visión sobre cómo la inteligencia artificial puede ser una herramienta 
+                        de creación artística sin perder la esencia humana. Una conversación profunda sobre el futuro de la música 
+                        y la cultura en la era digital.
+                    </p>
+                    
+                    <div class="podcast-highlights">
+                        <h4>Temas que exploramos:</h4>
+                        <ul class="highlights-list">
+                            <li>• La evolución del tango en la era digital</li>
+                            <li>• Cómo la IA puede amplificar la creatividad humana</li>
+                            <li>• El proceso creativo detrás de "Milonga Neural"</li>
+                            <li>• La recepción del público y la crítica</li>
+                            <li>• Planes futuros para el proyecto</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="podcast-cta">
+                        <a href="https://youtu.be/_rNzFiMfiD0" target="_blank" class="podcast-button neon-button">
+                            Ver Podcast Completo
+                            <span class="external-icon">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cross-Platform Section -->
+    <section class="cross-platform" id="cross-platform">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title neon-pulse">Estrategia Cross-Platform. Así es como el proyecto respira.</h2>
+            </div>
+            
+            <div class="platform-grid">
+                <div class="platform-card spotify-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="platform-icon">♪</div>
+                    <h3>Spotify</h3>
+                    <p>La experiencia sonora. Single oficial y playlist curadora.</p>
+                    <div class="sound-wave"></div>
+                </div>
+                
+                <div class="platform-card youtube-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="platform-icon">▶</div>
+                    <h3>YouTube</h3>
+                    <p>El corazón del proyecto: mini documental y videoclip oficial.</p>
+                    <div class="sound-wave"></div>
+                </div>
+                
+                <div class="platform-card instagram-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="platform-icon">📷</div>
+                    <h3>Instagram</h3>
+                    <p>Identidad cyber porteña: Reels con frases poéticas.</p>
+                    <div class="sound-wave"></div>
+                </div>
+                
+                <div class="platform-card tiktok-card" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="platform-icon">🎵</div>
+                    <h3>TikTok</h3>
+                    <p>El proceso como espectáculo y Challenge #TangoArtificial.</p>
+                    <div class="sound-wave"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-content" data-aos="fade-up">
+                <p class="footer-statement">
+                    Un Tanguero Artificial es una declaración de principios. 
+                    El futuro de nuestra cultura está esperando que tengamos el coraje de reimaginarlo.
+                </p>
+                
+                <div class="footer-cta">
+                    <p>Seguinos en todas las plataformas: <span class="neon-text">@untangueroartificial</span></p>
+                </div>
+                
+                <div class="footer-credits">
+                    <p>Concepto y dirección: Un Tanguero Artificial</p>
+                    <p>Música y visión original: Agustín...</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-grid"></div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
